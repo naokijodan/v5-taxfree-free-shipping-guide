@@ -99,11 +99,12 @@
     flex: 0 0 48px; width: 48px; height: 48px; border-radius: 16px;
     display: grid; place-items: center; font-size: 22px; font-weight: 900; color: #fff;
   }
-  .step:nth-child(1) .num { background: linear-gradient(135deg, var(--sun), var(--peach)); }
-  .step:nth-child(2) .num { background: linear-gradient(135deg, var(--sky), var(--grape)); }
-  .step:nth-child(3) .num { background: linear-gradient(135deg, var(--mint), var(--sky)); }
-  .step:nth-child(4) .num { background: linear-gradient(135deg, var(--pink), var(--grape)); }
-  .step:nth-child(5) .num { background: linear-gradient(135deg, var(--grape), var(--peach)); }
+  .step:nth-child(1) .num { background: linear-gradient(135deg, var(--mint), var(--sun)); }
+  .step:nth-child(2) .num { background: linear-gradient(135deg, var(--sun), var(--peach)); }
+  .step:nth-child(3) .num { background: linear-gradient(135deg, var(--sky), var(--grape)); }
+  .step:nth-child(4) .num { background: linear-gradient(135deg, var(--mint), var(--sky)); }
+  .step:nth-child(5) .num { background: linear-gradient(135deg, var(--pink), var(--grape)); }
+  .step:nth-child(6) .num { background: linear-gradient(135deg, var(--grape), var(--peach)); }
   .step .st-body { flex: 1; min-width: 0; }
   .step .st-title { display: block; font-size: 16.5px; font-weight: 800; margin-bottom: 5px; line-height: 1.5; }
   .step .st-text { font-size: 14px; color: var(--ink-soft); line-height: 1.85; margin-bottom: 6px; }
@@ -256,6 +257,15 @@
       </div>
 
       <div class="steps">
+
+        <div class="step">
+          <span class="num" aria-hidden="true">0</span>
+          <div class="st-body">
+            <span class="st-title">最初に EAGLE と同期して、新しいポリシーをシートに取り込む</span>
+            <p class="st-text">はじめに、<a href="https://naokijodan.github.io/v5-template-sync-guide/" target="_blank" rel="noopener">新しいポリシーやテンプレート作成後の、V5シートへの反映方法</a> の手順（EAGLEデータ更新で「テンプレート・ポリシーも取得する」にチェックして同期 → 初期設定で保存）を行ってください。</p>
+            <p class="st-note">これをしないと、TagShipping シートの R列「DDP/DDU設定」のドロップダウンに DDP_TF_（重さ）の選択肢が出ません。</p>
+          </div>
+        </div>
 
         <div class="step">
           <span class="num" aria-hidden="true">1</span>
